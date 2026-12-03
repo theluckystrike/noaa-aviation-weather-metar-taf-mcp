@@ -1,0 +1,55 @@
+{
+  "name": "noaa-aviation-weather-metar-taf-mcp",
+  "version": "1.0.0",
+  "description": "Live NOAA Aviation Weather Center METAR observations, TAF terminal forecasts, airport metadata, PIREPs, and AIRMET/SIGMET advisories over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/noaa-aviation-weather-metar-taf-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/noaa-aviation-weather-metar-taf-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/noaa-aviation-weather-metar-taf-mcp/",
+  "bin": {
+    "noaa-aviation-weather-metar-taf-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "aviation-weather",
+    "noaa",
+    "metar",
+    "taf",
+    "pirep",
+    "sigmet",
+    "flight-dispatch",
+    "cloudflare-workers"
+  ]
+}

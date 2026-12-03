@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/noaa-aviation-weather-metar-taf-mcp",
+  "title": "NOAA Aviation Weather METAR TAF MCP",
+  "description": "Live NOAA Aviation Weather METARs, TAFs, airport metadata, PIREPs, and AIRMET/SIGMET advisories.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/noaa-aviation-weather-metar-taf-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/noaa-aviation-weather-metar-taf-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://noaa-aviation-weather-metar-taf-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
